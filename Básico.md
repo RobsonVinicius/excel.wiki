@@ -1,4 +1,4 @@
 **$** - Fixa linha, coluna ou célula<br>
 : - Até <br>
-; - e
+; - e <br>
 SE - Condição
