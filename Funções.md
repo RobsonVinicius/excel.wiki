@@ -20,7 +20,7 @@ O **;** (ponto e vírgula ou vírgula - inglês) separa os intervalos não seque
 <br><br>
 
 Exemplos: <br>
-**(a1:b10)** - região da célula AI até B10 <br>
-**(a1;b20)** - célula A1 e B10 <br>
-**(a1:b10;c1:c10)** - região da célula A1 até B10 e C1 até C10 <br>
-******(a1;c1:c10)****** - célula A1 e a região da célula C1 até C10 <br>
+**(A1:B10)** - região da célula AI até B10 <br>
+**(A1;B20)** - célula A1 e B10 <br>
+**(A1:B10;C1:C10)** - região da célula A1 até B10 e C1 até C10 <br>
+******(A1;C1:C10)****** - célula A1 e a região da célula C1 até C10 <br>
