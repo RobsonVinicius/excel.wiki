@@ -9,6 +9,6 @@ Sintaxe:
 
 ***
 Função SE Aninhado <br><br>
-**=SE(condicao;valor se verdadeiro;Se(condicao;valor se verdadeiro;resp se falo))**
+**=SE(condicao;valor se verdadeiro;Se(condicao;valor se verdadeiro;resp se falo))**<br><br>
 **=SE(G12>=7;"Aprovado";SE(G12<5;"Reprovado";"Recuperação"))**
 
