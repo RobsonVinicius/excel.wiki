@@ -6,4 +6,9 @@ Sintaxe:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                 condição seja &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; condição não seja <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;                 satisfatória  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; satisfatório "caso contrário"
 
-![](https://github.com/RobsonVinicius/excel/se-aninhado-exemplo.jpg)
+
+***
+Função SE Aninhado <br><br>
+**=SE(condicao;valor se verdadeiro;Se(condicao;valor se verdadeiro;resp se falo))**
+**=SE(G12>=7;"Aprovado";SE(G12<5;"Reprovado";"Recuperação"))**
+
