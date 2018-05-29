@@ -2,7 +2,7 @@
 
 Sendo:
 * **Valor_Procurado:** aquele que será localizado na primeira coluna da tabela auxiliar; <br>
-* **Matriz_Tabela:** região de células que contêm as informações que iremos buscar; (Podemos criar nomes no campo marcador de célula) <br>
+* **Matriz_Tabela:** região de células que contêm as informações que iremos buscar; (Podemos criar nomes no campo caixa de nome) <br>
 * **Número_Coluna:** número da coluna da tabela auxiliar onde iremos buscar as informações <br>
 * **Tipo_Procura** <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0 ou False: busca exata;<br>
